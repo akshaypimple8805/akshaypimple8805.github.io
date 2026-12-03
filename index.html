@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akshay Pimple — B.Tech Engineer, Web Developer &amp; Micro-SaaS Builder</title>
+  <meta name="description" content="Akshay Pimple is a B.Tech student at Aurangabad College of Engineering and a web developer building WordPress sites, Blogger platforms, online tools, and Micro-SaaS products using HTML, CSS, JavaScript, PHP, and Java.">
+  <meta name="author" content="Akshay Pimple">
+  <meta name="theme-color" content="#05070c">
+  <link rel="canonical" href="https://akshaypimple8805.github.io/">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://akshaypimple8805.github.io/">
+  <meta property="og:title" content="Akshay Pimple — B.Tech Engineer &amp; Web Developer">
+  <meta property="og:description" content="Building and managing WordPress sites, Blogger platforms, online utility tools, and Micro-SaaS products.">
+  <meta property="og:image" content="https://akshaypimple8805.github.io/assets/images/akshay-pimple.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Akshay Pimple — B.Tech Engineer &amp; Web Developer">
+  <meta name="twitter:description" content="Web Developer, WordPress &amp; Blogger Builder, Online Tools &amp; Micro-SaaS Creator.">
+  <meta name="twitter:image" content="https://akshaypimple8805.github.io/assets/images/akshay-pimple.jpg">
+
+  <!-- Favicons (Personal Photo) -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+
+  <!-- Google Fonts: Manrope + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Structured Data (Person Schema) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Akshay Pimple",
+      "url": "https://akshaypimple8805.github.io/",
+      "jobTitle": "Web Developer & Micro-SaaS Builder",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Aurangabad College of Engineering"
+      },
+      "email": "mailto:akshaypimple880502@gmail.com",
+      "knowsAbout": ["HTML", "CSS", "JavaScript", "PHP", "Java", "WordPress", "Blogger", "Micro-SaaS", "Online Tools"],
+      "sameAs": [
+        "https://www.linkedin.com/in/akshay-pimpale-005a44223",
+        "https://www.instagram.com/_akshay_pimpale/?hl=en",
+        "https://ar.pinterest.com/techyakshayz/",
+        "https://mr.quora.com/profile/Akshay-Pimpale-14"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-blue" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-red" aria-hidden="true"></div>
+  <canvas id="code-bg" aria-hidden="true"></canvas>
+
+  <!-- Desktop Luminous Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-glow-ring" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="page-progress-track" aria-hidden="true">
+    <div class="page-progress-bar" id="page-progress-bar"></div>
+  </div>
+
+  <!-- Fixed Glass Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#home" class="brand" aria-label="Akshay Pimple Home">
+        <span class="brand-avatar-wrap">
+          <img src="assets/images/akshay-pimple.jpg" alt="Akshay Pimple" class="brand-avatar" width="38" height="38">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Akshay Pimple</span>
+          <span class="brand-tag">B.Tech Engineer</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#focus" class="nav-link" data-section="focus">What I Build</a>
+        <a href="#stack" class="nav-link" data-section="stack">Stack</a>
+        <a href="#services" class="nav-link" data-section="services">Services</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaypimple880502@gmail.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-pill btn-header-cta"
+          title="Message Akshay directly on Gmail"
+        >
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Direct Gmail
+        </a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide-in Navigation Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobile-backdrop" aria-hidden="true"></div>
+  <aside class="mobile-nav-drawer" id="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-drawer-head">
+      <div class="brand">
+        <span class="brand-avatar-wrap">
+          <img src="assets/images/akshay-pimple.jpg" alt="Akshay Pimple" class="brand-avatar" width="36" height="36">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Akshay Pimple</span>
+          <span class="brand-tag">Aurangabad College of Engineering</span>
+        </span>
+      </div>
+      <button type="button" class="mobile-close-btn" id="mobile-close-btn" aria-label="Close navigation menu">&times;</button>
+    </div>
+    <nav class="mobile-drawer-links">
+      <a href="#home" class="mobile-link"><span>01</span> Home</a>
+      <a href="#about" class="mobile-link"><span>02</span> About</a>
+      <a href="#focus" class="mobile-link"><span>03</span> What I Build</a>
+      <a href="#stack" class="mobile-link"><span>04</span> Tech Stack</a>
+      <a href="#services" class="mobile-link"><span>05</span> Services</a>
+      <a href="#contact" class="mobile-link"><span>06</span> Contact</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a
+        href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaypimple880502@gmail.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary btn-full"
+      >
+        Message on Gmail
+      </a>
+      <p class="mobile-email-note">akshaypimple880502@gmail.com</p>
+    </div>
+  </aside>
+
+  <!-- Right-Side Vertical Dot Rail Navigation -->
+  <nav class="side-nav" aria-label="Section quick navigation">
+    <a href="#home" class="side-dot active" data-section="home" aria-label="Home">
+      <span class="side-tooltip">01 Home</span>
+    </a>
+    <a href="#about" class="side-dot" data-section="about" aria-label="About">
+      <span class="side-tooltip">02 About</span>
+    </a>
+    <a href="#focus" class="side-dot" data-section="focus" aria-label="What I Build">
+      <span class="side-tooltip">03 What I Build</span>
+    </a>
+    <a href="#stack" class="side-dot" data-section="stack" aria-label="Tech Stack">
+      <span class="side-tooltip">04 Tech Stack</span>
+    </a>
+    <a href="#services" class="side-dot" data-section="services" aria-label="Services">
+      <span class="side-tooltip">05 Services</span>
+    </a>
+    <a href="#contact" class="side-dot" data-section="contact" aria-label="Contact">
+      <span class="side-tooltip">06 Contact</span>
+    </a>
+  </nav>
+
+  <main>
+    <!-- =========================================================
+         SECTION 01: HOME / HERO + AUTHORITY DOSSIER
+         ========================================================= -->
+    <section id="home" class="slide-card hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow-row">
+              <span class="eyebrow">B.TECH ENGINEER · WEB &amp; MICRO-SAAS BUILDER</span>
+              <span class="hero-badge">
+                <span class="badge-dot" aria-hidden="true"></span>
+                Available for Builds &amp; Collabs
+              </span>
+            </div>
+
+            <h1 class="hero-title">
+              <span class="hero-shimmer-red">I build fast web tools.</span><br>
+              <span class="hero-shimmer">I ship platforms that scale.</span>
+            </h1>
+
+            <p class="lede">
+              I’m <strong>Akshay Pimple</strong> — pursuing my B.Tech at <strong>Aurangabad College of Engineering</strong>.
+              I design, develop, and manage WordPress sites, Blogger ecosystems, online utility tools,
+              and lean Micro-SaaS products built to deliver real everyday value.
+            </p>
+
+            <div class="hero-cta-row">
+              <a
+                href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaypimple880502@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                Message Me on Gmail
+              </a>
+              <a href="#focus" class="btn btn-ghost">Explore What I Build</a>
+            </div>
+          </div>
+
+          <!-- Authority Profile Card (Upgraded over Reference) -->
+          <aside class="dossier-card" aria-label="Akshay Pimple Profile Summary">
+            <div class="dossier-top">
+              <div class="dossier-portrait-ring">
+                <img
+                  src="assets/images/akshay-pimple.jpg"
+                  alt="Portrait of Akshay Pimple"
+                  class="dossier-portrait"
+                  width="96"
+                  height="96"
+                >
+              </div>
+              <div class="dossier-identity">
+                <div class="dossier-kicker mono">ENGINEER PROFILE</div>
+                <h2 class="dossier-name">Akshay Pimple</h2>
+                <p class="dossier-role">Web Developer · WordPress &amp; Micro-SaaS</p>
+                <p class="dossier-campus">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                  </svg>
+                  B.Tech · Aurangabad College of Engineering
+                </p>
+              </div>
+            </div>
+
+            <div class="dossier-divider"></div>
+
+            <div class="dossier-meta">
+              <div class="dossier-meta-label mono">CORE STACK &amp; LEARNING</div>
+              <div class="chip-row">
+                <span class="tech-chip">HTML5</span>
+                <span class="tech-chip">CSS3</span>
+                <span class="tech-chip">JavaScript</span>
+                <span class="tech-chip">PHP</span>
+                <span class="tech-chip">WordPress</span>
+                <span class="tech-chip">Blogger</span>
+                <span class="tech-chip tech-chip-learning">Java · Learning</span>
+              </div>
+            </div>
+
+            <div class="dossier-email-box">
+              <a
+                href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaypimple880502@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="dossier-email-link"
+                title="Open Gmail to message Akshay Pimple"
+              >
+                <span class="mono">akshaypimple880502@gmail.com</span>
+                <span class="open-gmail-label">Open Gmail &rarr;</span>
+              </a>
+              <button type="button" class="copy-email-btn" data-copy-email="akshaypimple880502@gmail.com" aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Authority Proof Strip -->
+        <div class="proof-strip" aria-label="Key Credentials">
+          <div class="proof-item">
+            <span class="proof-value">B.Tech</span>
+            <span class="proof-label">Aurangabad College of Engineering</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">4+ Live Sites</span>
+            <span class="proof-label">AI Tools, Web Utilities &amp; WordPress Platforms</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">Full Web</span>
+            <span class="proof-label">HTML, CSS, JS, PHP &amp; Learning Java</span>
+          </div>
+          <div class="proof-item">
+            <span class="proof-value">Direct</span>
+            <span class="proof-label">Fast response via Gmail inbox</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 02: ABOUT
+         ========================================================= -->
+    <section id="about" class="slide-card">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">02 · ABOUT</div>
+          <div class="accent-bar" aria-hidden="true"></div>
+          <h2 class="section-title">Engineering discipline meets practical web building.</h2>
+          <p class="lede">
+            I combine computer engineering fundamentals with hands-on experience running live websites,
+            publishing platforms, and fast browser-based tools.
+          </p>
+        </div>
+
+        <div class="split-grid">
+          <article class="panel reveal">
+            <div class="panel-tag mono">BACKGROUND</div>
+            <h3>Who I am &amp; how I work</h3>
+            <p>
+              Currently pursuing my B.Tech at <strong>Aurangabad College of Engineering</strong>, I spend my time
+              designing, coding, and managing diverse web properties — from content-driven WordPress and Blogger
+              sites to dedicated online tool platforms and Micro-SaaS products.
+            </p>
+            <p>
+              I prefer clean fundamentals over unnecessary bloat: semantic HTML, responsive CSS, crisp JavaScript
+              interactivity, reliable PHP server logic, and a growing foundation in Java for structured software engineering.
+            </p>
+            <a href="#focus" class="text-link">See what I build &rarr;</a>
+          </article>
+
+          <article class="panel reveal">
+            <div class="panel-tag mono">PRINCIPLES</div>
+            <h3>What defines my builds</h3>
+            <ul class="check-list">
+              <li><strong>Purpose-first UX:</strong> Visitors should solve their task or find answers within seconds.</li>
+              <li><strong>Speed &amp; SEO baked in:</strong> Clean structure, mobile responsiveness, and fast asset delivery from day one.</li>
+              <li><strong>End-to-end ownership:</strong> Not just coding pages — managing uptime, content architecture, and continuous iteration.</li>
+              <li><strong>Always leveling up:</strong> Deepening backend and object-oriented engineering skills by learning Java.</li>
+            </ul>
+            <a
+              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaypimple880502@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-link"
+            >
+              Message me directly &rarr;
+            </a>
+          </article>
+        </div>
+
+        <div class="panel wide-callout reveal">
+          <div>
+            <div class="panel-tag mono">AUTHORITY &amp; COLLABORATION</div>
+            <h3>Built to launch, manage, and improve real web products</h3>
+            <p>
+              Whether it’s architecting a clean website from scratch, optimizing a WordPress or Blogger publication,
+              or shipping an online utility tool, I focus on outcomes that feel reliable and effortless to use.
+            </p>
+          </div>
+          <div class="callout-actions">
+            <a href="#contact" class="btn btn-primary">Start a Conversation</a>
+            <a href="#stack" class="btn btn-ghost">View Tech Stack</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 03: LIVE WEBSITES & WORK (FILTERABLE PORTFOLIO)
+         ========================================================= -->
+    <section id="focus" class="slide-card">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <div class="eyebrow">03 · LIVE WEBSITES &amp; WORK</div>
+            <div class="accent-bar" aria-hidden="true"></div>
+            <h2 class="section-title">Websites &amp; online tools I built.</h2>
+            <p class="lede">
+              Live online tools, AI Micro-SaaS utilities, and WordPress websites I designed, built, and actively manage.
+            </p>
+          </div>
+
+          <!-- Interactive Category Filter -->
+          <div class="filter-bar" role="tablist" aria-label="Filter websites by type">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="tools" role="tab" aria-selected="false">Tools &amp; Micro-SaaS</button>
+            <button type="button" class="filter-btn" data-filter="cms" role="tab" aria-selected="false">WordPress</button>
+          </div>
+        </div>
+
+        <div class="card-grid card-grid-2" id="focus-grid">
+          <article class="card card-highlight reveal" data-category="tools">
+            <div class="card-top">
+              <span class="tag tag-red">AI &amp; MICRO-SAAS</span>
+              <span class="live-pill mono"><span class="live-dot" aria-hidden="true"></span>doctorprescriptionreader.in</span>
+            </div>
+            <h3>Doctor Prescription Reader</h3>
+            <p>
+              AI-powered handwritten prescription reader, medical OCR scanner, pill/tablet identifier, and
+              multi-language prescription translator built for fast, accessible healthcare lookup.
+            </p>
+            <div class="card-stack">
+              <span>AI / OCR</span>
+              <span>PHP</span>
+              <span>JavaScript</span>
+              <span>Multi-Language SEO</span>
+            </div>
+            <div class="card-footer-row">
+              <a
+                href="https://doctorprescriptionreader.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link"
+              >
+                Visit doctorprescriptionreader.in &nearr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="tools">
+            <div class="card-top">
+              <span class="tag">ONLINE TOOL</span>
+              <span class="live-pill mono"><span class="live-dot" aria-hidden="true"></span>join2photos.in</span>
+            </div>
+            <h3>Join 2 Photos</h3>
+            <p>
+              Fast online photo merger to combine images side-by-side or vertically, build collages, and merge
+              multiple images to PDF directly in the browser with zero watermarks.
+            </p>
+            <div class="card-stack">
+              <span>HTML5 Canvas</span>
+              <span>JavaScript</span>
+              <span>CSS3</span>
+              <span>Image &amp; PDF Tool</span>
+            </div>
+            <div class="card-footer-row">
+              <a
+                href="https://join2photos.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link"
+              >
+                Visit join2photos.in &nearr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="tools">
+            <div class="card-top">
+              <span class="tag">ONLINE TOOL</span>
+              <span class="live-pill mono"><span class="live-dot" aria-hidden="true"></span>whatismycarspeed.in</span>
+            </div>
+            <h3>What Is My Car Speed</h3>
+            <p>
+              Real-time browser GPS speedometer and vehicle speed checker measuring live speed in km/h or mph,
+              0–60 / 0–100 km/h acceleration tests, and top speed tracking.
+            </p>
+            <div class="card-stack">
+              <span>Geolocation API</span>
+              <span>JavaScript</span>
+              <span>HTML5 / CSS3</span>
+              <span>Live Telemetry</span>
+            </div>
+            <div class="card-footer-row">
+              <a
+                href="https://whatismycarspeed.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link"
+              >
+                Visit whatismycarspeed.in &nearr;
+              </a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="cms">
+            <div class="card-top">
+              <span class="tag">WORDPRESS</span>
+              <span class="live-pill mono"><span class="live-dot" aria-hidden="true"></span>maharashtraboardsolutions.net</span>
+            </div>
+            <h3>Maharashtra Board Solutions</h3>
+            <p>
+              WordPress educational platform providing free Maharashtra State Board Balbharati textbook solutions
+              and Swadhyay digests for Classes 5 to 12 in Marathi and English.
+            </p>
+            <div class="card-stack">
+              <span>WordPress</span>
+              <span>PHP</span>
+              <span>Technical SEO</span>
+              <span>Content Architecture</span>
+            </div>
+            <div class="card-footer-row">
+              <a
+                href="https://maharashtraboardsolutions.net/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-link"
+              >
+                Visit maharashtraboardsolutions.net &nearr;
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="panel wide-callout reveal">
+          <div>
+            <div class="panel-tag mono">MORE WEBSITES &amp; PLATFORMS</div>
+            <h3>Also building Blogger sites &amp; custom web solutions</h3>
+            <p>
+              Alongside these live websites, I manage Blogger properties and build custom responsive web tools
+              engineered for speed, search visibility, and practical user value.
+            </p>
+          </div>
+          <div class="callout-actions">
+            <a
+              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaypimple880502@gmail.com&amp;su=Project%20Discussion%20-%20Akshay%20Pimple"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Pitch an Idea on Gmail
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 04: TECH STACK & LEARNING ROADMAP
+         ========================================================= -->
+    <section id="stack" class="slide-card">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">04 · TECH STACK</div>
+          <div class="accent-bar" aria-hidden="true"></div>
+          <h2 class="section-title">Languages, platforms &amp; engineering roadmap.</h2>
+          <p class="lede">
+            A grounded toolkit built around web standards, server-side scripting, CMS platforms,
+            and ongoing software engineering study.
+          </p>
+        </div>
+
+        <div class="stack-grid">
+          <article class="panel stack-panel reveal">
+            <div class="stack-head">
+              <span class="tag">FRONTEND</span>
+              <span class="stack-level mono">Core</span>
+            </div>
+            <h3>HTML, CSS &amp; JavaScript</h3>
+            <p>
+              Semantic HTML5 document structure, responsive CSS Grid/Flexbox design systems,
+              glassmorphic UI craftsmanship, and interactive client-side JavaScript logic.
+            </p>
+            <ul class="stack-list mono">
+              <li>HTML5 / Accessibility</li>
+              <li>CSS3 / Custom Properties</li>
+              <li>JavaScript (ES6+ / DOM)</li>
+            </ul>
+          </article>
+
+          <article class="panel stack-panel reveal">
+            <div class="stack-head">
+              <span class="tag">BACKEND</span>
+              <span class="stack-level mono">Active + Learning</span>
+            </div>
+            <h3>PHP &amp; Java</h3>
+            <p>
+              Using PHP for dynamic web utilities, forms, and CMS customization — while actively learning
+              <strong>Java</strong> to strengthen object-oriented programming and backend architecture.
+            </p>
+            <ul class="stack-list mono">
+              <li>PHP (Web &amp; Tool Logic)</li>
+              <li>Java (Currently Learning OOP)</li>
+              <li>REST / JSON Integrations</li>
+            </ul>
+          </article>
+
+          <article class="panel stack-panel reveal">
+            <div class="stack-head">
+              <span class="tag">PLATFORMS</span>
+              <span class="stack-level mono">Production</span>
+            </div>
+            <h3>WordPress &amp; Blogger</h3>
+            <p>
+              Hands-on management of publishing sites, layout customization, plugin/theme performance hygiene,
+              and SEO-ready information architecture.
+            </p>
+            <ul class="stack-list mono">
+              <li>WordPress Management</li>
+              <li>Blogger Customization</li>
+              <li>Technical &amp; On-Page SEO</li>
+            </ul>
+          </article>
+
+          <article class="panel stack-panel reveal">
+            <div class="stack-head">
+              <span class="tag tag-red">FOCUS</span>
+              <span class="stack-level mono">Builder</span>
+            </div>
+            <h3>Online Tools &amp; Micro-SaaS</h3>
+            <p>
+              Turning practical ideas into lightweight web utilities — focused on fast Time-to-Interactive,
+              clean user flows, and scalable static or server-backed hosting.
+            </p>
+            <ul class="stack-list mono">
+              <li>Micro-SaaS Prototyping</li>
+              <li>Utility Tool UX</li>
+              <li>Core Web Vitals Speed</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 05: SERVICES & PROCESS
+         ========================================================= -->
+    <section id="services" class="slide-card">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">05 · SERVICES</div>
+          <div class="accent-bar" aria-hidden="true"></div>
+          <h2 class="section-title">What I can build for you.</h2>
+          <p class="lede">
+            Clean, high-authority web builds crafted with precision — pick a direction below and message me directly.
+          </p>
+        </div>
+
+        <div class="card-grid card-grid-4">
+          <article class="card reveal">
+            <div class="card-top">
+              <span class="tag">WEB DEV</span>
+            </div>
+            <h3>Custom Websites</h3>
+            <p>Modern, responsive personal, portfolio, and business websites engineered in clean HTML, CSS, and JavaScript.</p>
+            <a href="#contact" class="card-link" data-preselect="Custom Website Development">Request website &rarr;</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top">
+              <span class="tag tag-red">MICRO-SAAS</span>
+            </div>
+            <h3>Online Tools &amp; MVPs</h3>
+            <p>Single-purpose browser utilities and lean Micro-SaaS tools built with intuitive UI and PHP/JS logic.</p>
+            <a href="#contact" class="card-link" data-preselect="Online Tool / Micro-SaaS Build">Build a tool &rarr;</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top">
+              <span class="tag">CMS</span>
+            </div>
+            <h3>WordPress &amp; Blogger</h3>
+            <p>Site setup, layout customization, technical SEO structure, and speed cleanup for blogs and content sites.</p>
+            <a href="#contact" class="card-link" data-preselect="WordPress Website / Optimization">Optimize CMS &rarr;</a>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-top">
+              <span class="tag">FRONTEND</span>
+            </div>
+            <h3>UI Redesigns</h3>
+            <p>Upgrading outdated pages into dark/light authoritative layouts that build instant visitor trust.</p>
+            <a href="#contact" class="card-link" data-preselect="UI Redesign & Performance">Upgrade UI &rarr;</a>
+          </article>
+        </div>
+
+        <!-- 3-Step Execution Strip -->
+        <div class="process-strip reveal" aria-label="Delivery process">
+          <div class="process-step">
+            <span class="process-num mono">STEP 01</span>
+            <h4>Scope via Gmail</h4>
+            <p>Share your goal, target audience, and references directly in my inbox.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-num mono">STEP 02</span>
+            <h4>Architect &amp; Build</h4>
+            <p>Structured layout, responsive code, and clean interactions engineered carefully.</p>
+          </div>
+          <div class="process-step">
+            <span class="process-num mono">STEP 03</span>
+            <h4>Refine &amp; Launch</h4>
+            <p>Mobile &amp; speed verification before deploying cleanly to your domain.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 06: CONTACT (DIRECT GMAIL + SOCIALS)
+         ========================================================= -->
+    <section id="contact" class="slide-card">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow-row">
+            <span class="eyebrow">06 · CONTACT</span>
+            <span class="hero-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              Direct Gmail · Fast Reply
+            </span>
+          </div>
+          <div class="accent-bar" aria-hidden="true"></div>
+          <h2 class="section-title">Send a direct message.</h2>
+          <p class="lede">
+            Click my email to open Gmail directly, or compose your note below to launch a pre-filled Gmail message.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Direct Gmail Message Composer -->
+          <form class="panel contact-form reveal" id="gmail-contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="e.g. Rohan Deshmukh" required>
+              </div>
+              <div class="field">
+                <label for="contact-email">Your Email</label>
+                <input type="email" id="contact-email" name="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="contact-topic">Topic</label>
+              <select id="contact-topic" name="topic">
+                <option value="General Inquiry">General Inquiry / Hello</option>
+                <option value="Custom Website Development">Custom Website Development</option>
+                <option value="Online Tool / Micro-SaaS Build">Online Tool / Micro-SaaS Build</option>
+                <option value="WordPress Website / Optimization">WordPress / Blogger Setup &amp; Optimization</option>
+                <option value="UI Redesign & Performance">UI Redesign &amp; Performance</option>
+                <option value="Collaboration">Engineering / Student Collaboration</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your website, tool idea, or question..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                Send via Gmail
+              </button>
+              <a
+                href="mailto:akshaypimple880502@gmail.com"
+                class="btn btn-ghost"
+                id="mailto-fallback-link"
+              >
+                Use Mail App
+              </a>
+            </div>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- Right: Direct Gmail Card & Social Profiles -->
+          <aside class="panel contact-info reveal">
+            <div class="panel-tag mono">DIRECT INBOX</div>
+            <h3>Reach Akshay Pimple</h3>
+            <p>
+              Clicking the email card below opens a new Gmail compose window addressed straight to me.
+            </p>
+
+            <div class="direct-gmail-card">
+              <a
+                href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaypimple880502@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="direct-gmail-main"
+              >
+                <span class="gmail-icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </span>
+                <span>
+                  <span class="gmail-label">Direct Gmail Message</span>
+                  <span class="gmail-address mono">akshaypimple880502@gmail.com</span>
+                </span>
+              </a>
+              <button type="button" class="copy-email-btn" data-copy-email="akshaypimple880502@gmail.com">
+                Copy
+              </button>
+            </div>
+
+            <ul class="check-list compact-list">
+              <li>WordPress, Blogger &amp; custom website inquiries</li>
+              <li>Online tools &amp; Micro-SaaS collaborations</li>
+              <li>HTML, CSS, JS, PHP &amp; Java learning connections</li>
+            </ul>
+
+            <div class="social-block">
+              <div class="panel-tag mono">SOCIAL PROFILES</div>
+              <div class="social-row">
+                <a
+                  href="https://www.instagram.com/_akshay_pimpale/?hl=en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="Instagram"
+                  title="Instagram (@_akshay_pimpale_)"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                  </svg>
+                </a>
+
+                <a
+                  href="https://www.linkedin.com/in/akshay-pimpale-005a44223"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                    <rect x="2" y="9" width="4" height="12"/>
+                    <circle cx="4" cy="4" r="2"/>
+                  </svg>
+                </a>
+
+                <a
+                  href="https://ar.pinterest.com/techyakshayz/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="Pinterest"
+                  title="Pinterest"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M9.5 19l1.8-7.2"/>
+                    <path d="M10.2 14.3c.7.9 1.9 1.2 3.1.8 2.1-.7 3-3.4 2.2-5.4-.8-2-3.4-2.7-5.4-1.8-1.7.8-2.6 2.7-2 4.5"/>
+                  </svg>
+                </a>
+
+                <a
+                  href="https://mr.quora.com/profile/Akshay-Pimpale-14"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="Quora"
+                  title="Quora"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7.5"/>
+                    <path d="M14.5 14.5L20 20"/>
+                  </svg>
+                </a>
+
+                <a
+                  href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaypimple880502@gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn social-btn-gmail"
+                  aria-label="Direct Gmail"
+                  title="Message on Gmail (akshaypimple880502@gmail.com)"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/akshay-pimple.jpg" alt="Akshay Pimple" class="footer-avatar" width="32" height="32">
+        <div>
+          <p class="footer-copy">&copy; <span id="current-year">2026</span> <strong>Akshay Pimple</strong>. B.Tech Engineer · Web Developer &amp; Micro-SaaS Builder.</p>
+          <p class="footer-sub">
+            Aurangabad College of Engineering ·
+            <a
+              href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaypimple880502@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-email-link"
+            >
+              akshaypimple880502@gmail.com
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="social-row">
+        <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram" title="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/akshay-pimpale-005a44223" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+        </a>
+        <a href="https://ar.pinterest.com/techyakshayz/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Pinterest" title="Pinterest">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M9.5 19l1.8-7.2"/>
+            <path d="M10.2 14.3c.7.9 1.9 1.2 3.1.8 2.1-.7 3-3.4 2.2-5.4-.8-2-3.4-2.7-5.4-1.8-1.7.8-2.6 2.7-2 4.5"/>
+          </svg>
+        </a>
+        <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Quora" title="Quora">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"/>
+            <path d="M14.5 14.5L20 20"/>
+          </svg>
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshaypimple880502@gmail.com" target="_blank" rel="noopener noreferrer" class="social-btn social-btn-gmail" aria-label="Direct Gmail" title="Direct Gmail">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/canvas-bg.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
